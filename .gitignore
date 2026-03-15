@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.vscode/
+*.pt
+*.bin
+checkpoint_tokens/
+visit_embeddings.csv
+visit_embeddings_per_visit.csv
